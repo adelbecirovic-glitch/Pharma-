@@ -1303,33 +1303,8 @@ $('jImport').onchange=e=>{
 };
 
 /* ---------- Wirtschaftskalender ---------- */
-// Termine der KW 47/48 laut Dow-Jones-Wochenvorschau, dpa-AFX-Wochenvorschau (finanzen.net) und aktiencheck; Notenbanktermine laut federalreserve.gov und ecb.europa.eu
+// Termine der KW 48/49 laut Dow-Jones-Wochenvorschau, dpa-AFX-Wochenvorschau (finanzen.net) und aktiencheck; Notenbanktermine laut federalreserve.gov und ecb.europa.eu
 const CAL=[
-  ['2026-11-16T03:00','CN','Einzelhandelsumsatz und Industrieproduktion Oktober',1,'k'],
-  ['2026-11-16T11:00','EU','Industrieproduktion Eurozone September',1,'k'],
-  ['2026-11-16T14:30','US','Empire-State-Index November',1,'k'],
-  ['2026-11-17T07:00','DE','Springer Nature – Zahlen 9 Monate',1,'u'],
-  ['2026-11-17T11:00','DE','ZEW-Konjunkturerwartungen November',2,'k'],
-  ['2026-11-17T12:00','US','Home Depot – Zahlen 3. Quartal',1,'u'],
-  ['2026-11-17T12:45','US','Walt Disney – Quartalszahlen',1,'u','laut Dow Jones 12:40'],
-  ['2026-11-17T14:30','US','Einzelhandelsumsatz Oktober',2,'k','Im- und Exportpreise Oktober ebenfalls 14:30'],
-  ['2026-11-17T15:15','US','Industrieproduktion und Kapazitätsauslastung Oktober',1,'k'],
-  ['2026-11-17T22:20','US','Nvidia – Zahlen 3. Quartal',2,'u'],
-  ['2026-11-18T08:00','UK','Verbraucherpreise Oktober',1,'k'],
-  ['2026-11-18T09:00','AT','Verbraucherpreise Oktober (endgültig)',1,'k'],
-  ['2026-11-18T10:00','EU','EZB-Finanzstabilitätsbericht',1,'z'],
-  ['2026-11-18T11:00','EU','Verbraucherpreise Eurozone Oktober (endgültig)',1,'k'],
-  ['2026-11-18T14:30','US','Baubeginne und Baugenehmigungen Oktober',1,'k'],
-  ['2026-11-18T15:25','US','EZB-Präsidentin Lagarde beim DealBook Summit',1,'z'],
-  ['2026-11-18T20:00','US','Fed-Protokoll der FOMC-Sitzung vom 27./28. Oktober',2,'z'],
-  ['2026-11-19T12:00','DE','Bundesbank-Monatsbericht',1,'k'],
-  ['2026-11-19T13:00','US','Walmart – Zahlen 3. Quartal',1,'u'],
-  ['2026-11-19T14:30','US','Philadelphia-Fed-Index November',1,'k','Erstanträge Arbeitslosenhilfe ebenfalls 14:30'],
-  ['2026-11-19T16:00','US','Frühindikatoren Oktober',1,'k'],
-  ['2026-11-20T08:00','DE','Erzeugerpreise Oktober',1,'k'],
-  ['2026-11-20T09:30','DE','Rede von EZB-Präsidentin Lagarde (Euro Finance Week)',2,'z','Bundesbank-Präsident Nagel um 14:00'],
-  ['2026-11-20T16:00','EU','Verbrauchervertrauen Eurozone November (vorab)',1,'k'],
-  ['2026-11-20T16:00','US','Verbraucherstimmung Uni Michigan November (2. Umfrage)',2,'k'],
   ['2026-11-23T09:30','DE','Einkaufsmanagerindizes Industrie und Dienstleistungen November (HCOB Flash)',3,'k'],
   ['2026-11-23T10:00','EU','Einkaufsmanagerindizes Eurozone November (HCOB Flash)',3,'k'],
   ['2026-11-23T10:30','UK','Einkaufsmanagerindizes November (Flash)',1,'k'],
@@ -1351,6 +1326,29 @@ const CAL=[
   ['2026-11-26T13:30','EU','EZB-Protokoll der Ratssitzung vom 28./29. Oktober',2,'z'],
   ['2026-11-27T09:55','DE','Arbeitsmarktdaten November',2,'k'],
   ['2026-11-27T11:00','EU','Wirtschaftsvertrauen Eurozone November',1,'k','Industrie- und Verbrauchervertrauen ebenfalls 11:00'],
+  ['2026-11-30T02:30','CN','Einkaufsmanagerindizes Industrie und Dienstleistungen November (CFLP/NBS)',1,'k'],
+  ['2026-11-30T08:00','DE','Einzelhandelsumsatz Oktober',1,'k','Import- und Exportpreise Oktober ebenfalls 08:00'],
+  ['2026-11-30T10:00','DE','Verbraucherpreise November aus sechs Bundesländern',1,'k'],
+  ['2026-11-30T11:15','DE','MTU Aero Engines – Kapitalmarkttag',1,'u'],
+  ['2026-11-30T14:00','DE','Verbraucherpreise November (vorläufig)',3,'k'],
+  ['2026-11-30T15:45','US','Einkaufsmanagerindex Chicago November',1,'k'],
+  ['2026-11-30T17:30','EU','EZB-Präsidentin Lagarde – Anhörung im Wirtschaftsausschuss des EU-Parlaments',2,'z'],
+  ['2026-12-01T09:55','DE','Einkaufsmanagerindex Industrie November (2. Veröffentlichung)',2,'k'],
+  ['2026-12-01T10:00','EU','Einkaufsmanagerindex Industrie Eurozone November (2. Veröffentlichung)',2,'k'],
+  ['2026-12-01T11:00','EU','Verbraucherpreise Eurozone November (Vorabschätzung)',2,'k'],
+  ['2026-12-01T16:00','US','ISM-Index Industrie November',3,'k','JOLTS-Stellenangebote Oktober und Bauausgaben ebenfalls 16:00'],
+  ['2026-12-02T07:00','DE','Aurubis – Jahreszahlen',1,'u'],
+  ['2026-12-02T11:00','EU','Arbeitsmarktdaten Eurozone Oktober',1,'k'],
+  ['2026-12-02T14:15','US','ADP-Arbeitsmarktbericht November',1,'k'],
+  ['2026-12-02T22:00','US','Salesforce – Zahlen 3. Quartal',1,'u'],
+  ['2026-12-03T09:55','DE','Einkaufsmanagerindex Dienstleistungen November (2. Veröffentlichung)',2,'k'],
+  ['2026-12-03T10:00','EU','Einkaufsmanagerindex Dienstleistungen Eurozone November (2. Veröffentlichung)',2,'k','Lagarde im Gespräch mit dem Bundespräsidenten ebenfalls 10:00'],
+  ['2026-12-03T14:30','US','Erstanträge Arbeitslosenhilfe (Woche)',1,'k'],
+  ['2026-12-03T16:00','US','ISM-Index Dienstleistungen November',3,'k','Auftragseingang Industrie Oktober ebenfalls 16:00; Nvidia-Chef Huang vor US-Senatsausschuss'],
+  ['2026-12-03T22:05','DE','Überprüfung der DAX-Index-Zusammensetzung',1,'u'],
+  ['2026-12-04T11:00','EU','Einzelhandelsumsatz Eurozone Oktober',1,'k','OECD-Wirtschaftsausblick ebenfalls 11:00'],
+  ['2026-12-04T14:30','US','Arbeitsmarktbericht November',3,'k'],
+  ['2026-12-04T16:00','US','Verbraucherstimmung Uni Michigan Dezember (1. Umfrage)',2,'k'],
   ['2026-12-09T20:00','US','Fed-Zinsentscheid (FOMC) mit Projektionen',3,'z','Sitzung 8.–9. Dezember'],
   ['2026-12-17T14:15','EU','EZB-Zinsentscheid',3,'z','Sitzung 16.–17. Dezember, Pressekonferenz üblicherweise 14:45']
 ];
@@ -1399,7 +1397,7 @@ $('uAdd').onclick=()=>{
   uCal.push({d:real.toISOString(),cc:$('uCc').value,e,w:+$('uW').value}); store.set('calUser',uCal);
   $('uE').value=''; m.className='msg good'; m.textContent='Termin hinzugefügt.'; renderCal();
 };
-$('calSrc').innerHTML='Termine laut <a href="https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-4-dezember-2026-16079016" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau</a>, <a href="https://www.finanzen.at/nachrichten/aktien/konjunktur-im-blick-eine-woche-voller-wachstum-1036788260" target="_blank" rel="noopener">Dow Jones Konjunktur im Blick KW 48</a>, <a href="https://aktiencheck.de/artikel/dax-wochenausblick-ifo-einkaufsmanager-bip-und-zwei-kapitalmarkttage-welche" target="_blank" rel="noopener">aktiencheck-Wochenausblick</a>, <a href="https://www.finanznachrichten.de/nachrichten-2026-11/70126556-wochenvorschau-16-bis-22-november-47-kw-015.htm" target="_blank" rel="noopener">Dow-Jones-Wochenvorschau KW 47</a>, <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html" target="_blank" rel="noopener">EZB</a> und <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a>, Stand 22. November 2026. Termine können sich kurzfristig ändern.';
+$('calSrc').innerHTML='Termine laut <a href="https://www.finanznachrichten.de/nachrichten-2026-11/70247413-wochenvorschau-30-november-bis-6-dezember-49-kw-015.htm" target="_blank" rel="noopener">Dow-Jones-Wochenvorschau KW 49</a>, <a href="https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-4-dezember-2026-16079016" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau</a>, <a href="https://www.finanzen.at/nachrichten/aktien/konjunktur-im-blick-eine-woche-voller-wachstum-1036788260" target="_blank" rel="noopener">Dow Jones Konjunktur im Blick KW 48</a>, <a href="https://aktiencheck.de/artikel/dax-wochenausblick-ifo-einkaufsmanager-bip-und-zwei-kapitalmarkttage-welche" target="_blank" rel="noopener">aktiencheck-Wochenausblick</a>, <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html" target="_blank" rel="noopener">EZB</a> und <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a>, Stand 29. November 2026. Termine können sich kurzfristig ändern.';
 renderCal(); setInterval(renderCal,30000);
 
 
@@ -1936,7 +1934,7 @@ ddCalc();
 
 /* ---------- Wochenrückblick ---------- */
 // Wird jeden Sonntag automatisch aktualisiert. Format: {kw,zeitraum,schluss,veraenderung,hoch,tief,text,punkte:[...],quellen:[[Titel,URL],...]}
-const REVIEW={kw:'KW 47',zeitraum:'16.–20. November 2026',schluss:24803,veraenderung:-7.28,text:'Der DAX hat die schwächste Woche des Jahres hinter sich: An allen fünf Handelstagen ging es abwärts, am Freitag rutschte der Index mit einem Minus von 2,6 Prozent auf rund 24.803 Punkte und damit unter die Marke von 25.000 sowie unter die 200-Tage-Linie. Auslöser war ein weltweiter Ausverkauf bei Technologiewerten, getrieben von Zweifeln an der Rentabilität der KI-Investitionen. Hinzu kamen Zinssorgen, weil die Fed im Dezember eine Zinserhöhung signalisiert.',punkte:['SAP verlor auf Wochensicht rund 14 Prozent, weil Anleger eine Verdrängung klassischer Software durch KI-Agenten fürchten.','Die Deutsche Bank büßte gut 12 Prozent ein, belastet durch Berichte über ein Datenleck und mögliche verdeckte Verluste in Italien, die die Bank zurückweist.','Das Fed-Protokoll vom Mittwoch zeigte, dass fast alle Notenbanker im Dezember eine Zinserhöhung erwarten.','Trotz Rekordzahlen von Nvidia blieb die Stimmung schlecht; zum Wochenschluss belastete eine ausgeweitete SEC-Untersuchung zu dem Konzern.','Einziger Wochengewinner im DAX war Vonovia, gestützt von fallenden Anleiherenditen.'],quellen:[['aktiencheck: DAX Gewinner und Verlierer der Woche','https://aktiencheck.de/artikel/dax-gewinner-und-verlierer-der-woche-vonovia-trotzt-dem-7-prozent-crash-sap'],['dpa-AFX: Dax fällt unter 25.000 Punkte – Schwache Techs (boerse.de)','https://www.boerse.de/nachrichten-amp/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-faellt-unter-25000-Punkte-Schwache-Techs/38731153'],['finanzen.net: DAX geht unter 25.000-Punkte-Marke ins Wochenende','https://www.finanzen.net/nachricht/aktien/dax-aktuell-im-sog-der-weltboersen-dax-geht-unter-25-000-punkte-marke-ins-wochenende-sechster-verlusttag-16077834'],['dts: Dax fällt 2,6 Prozent auf 24.803 Punkte (ad-hoc-news)','https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-faellt-2-6-prozent-auf-24-803-punkte/70540679'],['aktiencheck: DAX Wochenbilanz Donnerstag','https://aktiencheck.de/artikel/dax-wochenbilanz-25464-punkte-knapp-5-prozent-unter-dem-rekord-von-vor-einer']]};
+const REVIEW={kw:'KW 48',zeitraum:'23.–27. November 2026',schluss:25441,veraenderung:2.57,text:'Nach dem Einbruch der Vorwoche hat sich der DAX deutlich erholt und rund 2,6 Prozent auf 25.441 Punkte gewonnen. Der Weg dorthin war holprig: Einem kräftigen Plus zum Wochenstart folgten zwei Verlusttage mit dem tiefsten Schlussstand seit Juli, ausgelöst durch neue US-Zollpläne und erneuten Druck auf KI-Aktien. Ab Donnerstag ging es wieder klar aufwärts, der Index kletterte zurück über die 200-Tage-Linie.',punkte:['Die Rückkehr von Jensen Huang an die Nvidia-Spitze sorgte am Montag für eine Rally bei Technologiewerten, die aber nicht lange anhielt.','Pläne Washingtons für neue Zölle gegen China, die EU und weitere Handelspartner drückten den DAX am Mittwoch auf 24.702 Punkte.','Rheinmetall war mit gut 14 Prozent Wochengewinner, gestützt vom Kapitalmarkttag am Freitag; auch BMW und VW legten kräftig zu.','Die Commerzbank verlor rund 10 Prozent, belastet vom anhaltenden Übernahmeringen mit der UniCredit und Sorgen um die Dividende.','Wegen Thanksgiving blieben die US-Börsen am Donnerstag geschlossen und handelten am Freitag nur verkürzt.'],quellen:[['dpa-AFX: KI-Erholung zieht auch Dax weiter nach oben (ariva.de)','https://www.ariva.de/news/roundup-aktien-frankfurt-schluss-ki-erholung-zieht-auch-dax-12223147'],['finanzen.net: Aktien Frankfurt Schluss vom 27.11.2026','https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-schluss-ki-erholung-zieht-auch-dax-weiter-nach-oben-16090883'],['aktiencheck: DAX-Analyse der Woche – Gewinner und Verlierer','https://aktiencheck.de/artikel/dax-analyse-der-woche-dax-gewinner-rheinmetall-bmw-vw-dax-verlierer-commerzbank'],['aktiencheck: DAX Wochenbilanz 25.441 Punkte, plus 2,6 Prozent','https://aktiencheck.de/artikel/dax-wochenbilanz-25441-punkte-plus-26-prozent-rente-zoelle-eu-gipfel-und-fed']]};
 function renderReview(){
   const r=REVIEW, el=$('review');
   if(!r){el.innerHTML='<div class="msg">Der erste Rückblick erscheint am Sonntag, 25. Oktober, nach Handelsschluss der Woche. Ab dann steht hier jede Woche, wie sich der DAX bewegt hat und welche Ereignisse ihn bewegt haben.</div>';return;}
