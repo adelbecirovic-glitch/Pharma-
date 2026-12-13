@@ -1303,31 +1303,8 @@ $('jImport').onchange=e=>{
 };
 
 /* ---------- Wirtschaftskalender ---------- */
-// Termine der KW 48/49 laut Dow-Jones-Wochenvorschau, dpa-AFX-Wochenvorschau (finanzen.net) und aktiencheck; Notenbanktermine laut federalreserve.gov und ecb.europa.eu
+// Termine der KW 50/51 laut Dow-Jones-Wochenvorschau, dpa-AFX-Wochenvorschau (finanzen.net) und aktiencheck; Notenbanktermine laut federalreserve.gov und EZB-Kalender
 const CAL=[
-  ['2026-11-30T02:30','CN','Einkaufsmanagerindizes Industrie und Dienstleistungen November (CFLP/NBS)',1,'k'],
-  ['2026-11-30T08:00','DE','Einzelhandelsumsatz Oktober',1,'k','Import- und Exportpreise Oktober ebenfalls 08:00'],
-  ['2026-11-30T10:00','DE','Verbraucherpreise November aus sechs Bundesländern',1,'k'],
-  ['2026-11-30T11:15','DE','MTU Aero Engines – Kapitalmarkttag',1,'u'],
-  ['2026-11-30T14:00','DE','Verbraucherpreise November (vorläufig)',3,'k'],
-  ['2026-11-30T15:45','US','Einkaufsmanagerindex Chicago November',1,'k'],
-  ['2026-11-30T17:30','EU','EZB-Präsidentin Lagarde – Anhörung im Wirtschaftsausschuss des EU-Parlaments',2,'z'],
-  ['2026-12-01T09:55','DE','Einkaufsmanagerindex Industrie November (2. Veröffentlichung)',2,'k'],
-  ['2026-12-01T10:00','EU','Einkaufsmanagerindex Industrie Eurozone November (2. Veröffentlichung)',2,'k'],
-  ['2026-12-01T11:00','EU','Verbraucherpreise Eurozone November (Vorabschätzung)',2,'k'],
-  ['2026-12-01T16:00','US','ISM-Index Industrie November',3,'k','JOLTS-Stellenangebote Oktober und Bauausgaben ebenfalls 16:00'],
-  ['2026-12-02T07:00','DE','Aurubis – Jahreszahlen',1,'u'],
-  ['2026-12-02T11:00','EU','Arbeitsmarktdaten Eurozone Oktober',1,'k'],
-  ['2026-12-02T14:15','US','ADP-Arbeitsmarktbericht November',1,'k'],
-  ['2026-12-02T22:00','US','Salesforce – Zahlen 3. Quartal',1,'u'],
-  ['2026-12-03T09:55','DE','Einkaufsmanagerindex Dienstleistungen November (2. Veröffentlichung)',2,'k'],
-  ['2026-12-03T10:00','EU','Einkaufsmanagerindex Dienstleistungen Eurozone November (2. Veröffentlichung)',2,'k','Lagarde im Gespräch mit dem Bundespräsidenten ebenfalls 10:00'],
-  ['2026-12-03T14:30','US','Erstanträge Arbeitslosenhilfe (Woche)',1,'k'],
-  ['2026-12-03T16:00','US','ISM-Index Dienstleistungen November',3,'k','Auftragseingang Industrie Oktober ebenfalls 16:00; Nvidia-Chef Huang vor US-Senatsausschuss'],
-  ['2026-12-03T22:05','DE','Überprüfung der DAX-Index-Zusammensetzung',1,'u'],
-  ['2026-12-04T11:00','EU','Einzelhandelsumsatz Eurozone Oktober',1,'k','OECD-Wirtschaftsausblick ebenfalls 11:00'],
-  ['2026-12-04T14:30','US','Arbeitsmarktbericht November',3,'k'],
-  ['2026-12-04T16:00','US','Verbraucherstimmung Uni Michigan Dezember (1. Umfrage)',2,'k'],
   ['2026-12-07T07:00','DE','TKMS und TK Accelis – Jahreszahlen',1,'u','Stabilus ebenfalls 07:00'],
   ['2026-12-07T08:00','DE','Auftragseingang Industrie Oktober',2,'k','Umsatz verarbeitendes Gewerbe ebenfalls 08:00'],
   ['2026-12-07T10:30','DE','Sentix-Konjunkturindex Dezember',1,'k'],
@@ -1347,7 +1324,30 @@ const CAL=[
   ['2026-12-10T22:15','US','Costco – Zahlen 1. Quartal',1,'u'],
   ['2026-12-11T07:00','DE','Fraport – Verkehrszahlen November',1,'u','US-Haushaltsfrist (Shutdown-Risiko) am Freitag'],
   ['2026-12-11T08:00','UK','BIP Oktober',1,'k','Industrieproduktion und Handelsbilanz ebenfalls 08:00'],
-  ['2026-12-17T14:15','EU','EZB-Zinsentscheid',3,'z','Sitzung 16.–17. Dezember, Pressekonferenz üblicherweise 14:45']
+  ['2026-12-14T07:00','DE','Ceconomy – Jahreszahlen',1,'u','Pressekonferenz 10:00; ifo-Konjunkturprognose im Tagesverlauf'],
+  ['2026-12-14T22:05','US','Oracle – Zahlen 2. Quartal',1,'u'],
+  ['2026-12-15T03:00','CN','Einzelhandelsumsatz und Industrieproduktion November',1,'k'],
+  ['2026-12-15T08:00','UK','Arbeitsmarktdaten',1,'k'],
+  ['2026-12-15T11:00','DE','ZEW-Konjunkturerwartungen Dezember',2,'k','laut Dow Jones 11:05; Industrieproduktion Eurozone Oktober 11:00'],
+  ['2026-12-15T14:30','US','Erzeugerpreise November und Empire-State-Index Dezember',1,'k'],
+  ['2026-12-16T07:00','DE','Thyssenkrupp Nucera – Jahreszahlen',1,'u'],
+  ['2026-12-16T08:00','UK','Verbraucherpreise November',1,'k'],
+  ['2026-12-16T09:30','DE','Einkaufsmanagerindizes Industrie und Dienstleistungen Dezember (Flash)',3,'k'],
+  ['2026-12-16T10:00','EU','Einkaufsmanagerindizes Eurozone Dezember (Flash)',3,'k'],
+  ['2026-12-16T14:30','US','Einzelhandelsumsatz November',2,'k'],
+  ['2026-12-16T15:15','US','Industrieproduktion und Kapazitätsauslastung November',1,'k'],
+  ['2026-12-16T15:45','US','Einkaufsmanagerindizes Dezember (Flash)',1,'k'],
+  ['2026-12-17T10:00','DE','ifo-Geschäftsklima Dezember',3,'k','Metro und Zeiss-Gruppe – Jahreszahlen ebenfalls 10:00'],
+  ['2026-12-17T11:00','EU','Verbraucherpreise Eurozone November (endgültig)',1,'k'],
+  ['2026-12-17T13:00','UK','Bank of England – Zinsentscheid',2,'z'],
+  ['2026-12-17T14:15','EU','EZB-Zinsentscheid mit Stabsprojektionen',3,'z','Pressekonferenz 14:45; Markt rechnet mit weiterer Zinserhöhung'],
+  ['2026-12-17T14:30','US','Philly-Fed-Index, Baubeginne und Erstanträge Arbeitslosenhilfe',1,'k','Import- und Exportpreise November ebenfalls 14:30'],
+  ['2026-12-17T22:00','US','Micron – Zahlen 1. Quartal',1,'u','Nike 22:15'],
+  ['2026-12-18T08:00','DE','Erzeugerpreise November und NIM-Konsumklima Januar',1,'k'],
+  ['2026-12-18T10:00','DE','Bundesbank – Halbjahresprognose für Deutschland',1,'k'],
+  ['2026-12-18T16:00','US','Verbraucherstimmung Uni Michigan Dezember (2. Umfrage)',2,'k','Großer Verfallstag an der Eurex; Bank of Japan entscheidet über Zinsen (ohne Uhrzeit)'],
+  ['2027-01-27T20:00','US','Fed-Zinsentscheid (FOMC)',3,'z','Sitzung 26.–27. Januar, Pressekonferenz üblicherweise 20:30'],
+  ['2027-02-04T14:15','EU','EZB-Zinsentscheid',3,'z','Sitzung 3.–4. Februar, Pressekonferenz üblicherweise 14:45']
 ];
 // Ortszeit Frankfurt/Wien (MEZ oder MESZ) in echten Zeitpunkt umrechnen
 function berlinToDate(d,t){const g=new Date(d+'T'+t+':00Z');let off=(tzMinutes('Europe/Berlin',g)-tzMinutes('UTC',g)+1440)%1440;if(off>720)off-=1440;return new Date(g.getTime()-off*60000);}
@@ -1394,7 +1394,7 @@ $('uAdd').onclick=()=>{
   uCal.push({d:real.toISOString(),cc:$('uCc').value,e,w:+$('uW').value}); store.set('calUser',uCal);
   $('uE').value=''; m.className='msg good'; m.textContent='Termin hinzugefügt.'; renderCal();
 };
-$('calSrc').innerHTML='Termine laut <a href="https://www.finanznachrichten.de/nachrichten-2026-12/70308030-wochenvorschau-7-bis-13-dezember-50-kw-015.htm" target="_blank" rel="noopener">Dow-Jones-Wochenvorschau KW 50</a>, <a href="https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-18-dezember-2026-16103196" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau</a>, <a href="https://aktiencheck.de/artikel/dax-analyse-wochenausblick-kw-50-fed-munich-re-airbus-broadcom-dax-aktien" target="_blank" rel="noopener">aktiencheck-Wochenausblick KW 50</a>, <a href="https://www.lbbw.de/artikel/maerkte-verstehen/termine-dezember-2026_antz7oxdg2_d.html" target="_blank" rel="noopener">LBBW-Termine Dezember</a>, <a href="https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.de.html" target="_blank" rel="noopener">EZB</a> und <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a>, Stand 6. Dezember 2026. Termine können sich kurzfristig ändern.';
+$('calSrc').innerHTML='Termine laut <a href="https://www.finanzen.net/nachricht/aktien/wochenvorschau-14-bis-20-dezember-51-kw-16113937" target="_blank" rel="noopener">Dow-Jones-Wochenvorschau KW 51</a>, <a href="https://www.finanzen.net/nachricht/aktien/wochenvorschau-termine-bis-22-dezember-2026-16108316" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau</a>, <a href="https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine" target="_blank" rel="noopener">aktiencheck-Wochenausblick KW 51</a>, <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a> und <a href="https://fedratecalc.com/de/ezb-zinsentscheid/" target="_blank" rel="noopener">EZB-Sitzungskalender (Übersicht)</a>, Stand 13. Dezember 2026. Termine können sich kurzfristig ändern.';
 renderCal(); setInterval(renderCal,30000);
 
 
@@ -1931,7 +1931,7 @@ ddCalc();
 
 /* ---------- Wochenrückblick ---------- */
 // Wird jeden Sonntag automatisch aktualisiert. Format: {kw,zeitraum,schluss,veraenderung,hoch,tief,text,punkte:[...],quellen:[[Titel,URL],...]}
-const REVIEW={kw:'KW 49',zeitraum:'30. November – 4. Dezember 2026',schluss:25917,veraenderung:1.9,tief:25360,text:'Der DAX hat seine Erholung vom Novembereinbruch fortgesetzt und die zweite Gewinnwoche in Folge mit rund 1,9 Prozent Plus bei 25.917 Punkten beendet. Nach einem schwachen Wochenstart ging es an vier Handelstagen in Folge nach oben. Ein überraschend schwacher US-Arbeitsmarktbericht dämpfte die Sorge vor weiteren Zinserhöhungen, während Zweifel am KI-Geschäft Technologiewerte belasteten.',punkte:['Die deutsche Inflation ging im November laut vorläufigen Daten auf 2,6 Prozent zurück, auch in der Eurozone ließ der Preisdruck nach.','In den USA fiel die Beschäftigung im November überraschend um 6.000 Stellen, die Vormonate wurden nach unten korrigiert.','Ein Medienbericht über mögliche Umsatzprobleme bei OpenAI vor einem Börsengang setzte am Freitag Chip- und KI-Werte unter Druck.','Auf Wochensicht führten Siemens Energy, Infineon und Daimler Truck den DAX an, Volkswagen, Zalando und Mercedes-Benz lagen hinten.','Für den Fed-Entscheid am 9. Dezember rechnet der Markt weitgehend mit einer Zinserhöhung um 0,25 Prozentpunkte.'],quellen:[['dpa-AFX: Dax trotzt KI-Sorgen – Zinsängste schwinden (Deutsche Börse)','https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-trotzt-KI-Sorgen---Zinsaengste-schwinden-b5e5f022-4c19-43e1-8eed-ec0113af6cbd'],['aktiencheck: DAX-Analyse der Woche und Ausblick KW 50','https://aktiencheck.de/artikel/dax-analyse-wochenausblick-kw-50-fed-munich-re-airbus-broadcom-dax-aktien'],['aktiencheck: DAX Tagesbilanz 25.917,05 Punkte und zweite Gewinnwoche','https://aktiencheck.de/artikel/dax-tagesbilanz-2591705-punkte-und-zweite-gewinnwoche-jobschock-openai-zweifel'],['wallstreet-online: Wochenrückblick','https://www.wallstreet-online.de/nachricht/21799058-nullwoche']]};
+const REVIEW={kw:'KW 50',zeitraum:'7.–11. Dezember 2026',schluss:25316,veraenderung:-2.32,hoch:26072,tief:24891,text:'Nach zwei Gewinnwochen hat der DAX deutlich nachgegeben und die Woche mit rund 2,3 Prozent Minus bei 25.316 Punkten beendet. Zur Wochenmitte stieg er vor dem Fed-Entscheid noch kurz über 26.000 Punkte, danach drückten Zinssorgen und Zweifel an der Finanzierung von KI-Projekten die Kurse. Am Freitag rutschte der Index zeitweise unter 25.000 Punkte, erholte sich bis zum Schluss aber ein Stück.',punkte:['Die Fed hob den Leitzins am Mittwoch um 0,25 Prozentpunkte auf 4,00 bis 4,25 Prozent an und stellte weitere Schritte im kommenden Jahr in Aussicht.','Die US-Inflation lag im November bei 3,7 Prozent und bestärkte die Erwartung einer weiter straffen Geldpolitik.','Der Baustopp eines großen KI-Rechenzentrums wegen fehlender Finanzierung verstärkte die Sorge um hoch verschuldete KI-Firmen und belastete Technologiewerte.','Die deutsche Industrieproduktion fiel im Oktober um 2,8 Prozent gegenüber dem Vormonat.','Im DAX legten MTU, Continental und Rheinmetall zu, während Omterra (vormals Siemens Energy), Brenntag, RWE und SAP deutlich verloren.'],quellen:[['dpa-AFX: Dax bremst die Talfahrt – Miese Wochenbilanz (finanzen.at)','https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-bremst-die-talfahrt-miese-wochenbilanz-1036838698'],['aktiencheck: Gewinner und Verlierer der Woche KW 50','https://aktiencheck.de/artikel/dax-unter-25000-gewinner-verlierer-der-woche-kw50-2026'],['aktiencheck: Wochenrückblick KW 50','https://aktiencheck.de/artikel/wochenrueckblick-kw-50-2026-ki-finanzierungsangst-boersenwoche'],['dpa-AFX: Zins- und KI-Sorgen belasten den Dax schwer (Deutsche Börse)','https://live.deutsche-boerse.com/nachrichten/Aktien-Frankfurt-Schluss-Zins--und-KI-Sorgen-belasten-den-Dax-schwer-7823f25b-2c33-470b-914a-0b4f076b2903']]};
 function renderReview(){
   const r=REVIEW, el=$('review');
   if(!r){el.innerHTML='<div class="msg">Der erste Rückblick erscheint am Sonntag, 25. Oktober, nach Handelsschluss der Woche. Ab dann steht hier jede Woche, wie sich der DAX bewegt hat und welche Ereignisse ihn bewegt haben.</div>';return;}
