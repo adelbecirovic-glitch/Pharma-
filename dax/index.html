@@ -1303,30 +1303,8 @@ $('jImport').onchange=e=>{
 };
 
 /* ---------- Wirtschaftskalender ---------- */
-// Termine der KW 51/52 laut Dow-Jones-Wochenvorschau, dpa-AFX-Wochenvorschau (onvista, finanznachrichten.de) und aktiencheck; Notenbanktermine laut federalreserve.gov und EZB
+// Termine der KW 52/53 laut Dow-Jones-Wochenvorschau (finanznachrichten.de), dpa-AFX-Wochenvorschau (finanzen.at, onvista) und captrader; Notenbanktermine laut federalreserve.gov und EZB
 const CAL=[
-  ['2026-12-14T07:00','DE','Ceconomy – Jahreszahlen',1,'u','Pressekonferenz 10:00; ifo-Konjunkturprognose im Tagesverlauf'],
-  ['2026-12-14T22:05','US','Oracle – Zahlen 2. Quartal',1,'u'],
-  ['2026-12-15T03:00','CN','Einzelhandelsumsatz und Industrieproduktion November',1,'k'],
-  ['2026-12-15T08:00','UK','Arbeitsmarktdaten',1,'k'],
-  ['2026-12-15T11:00','DE','ZEW-Konjunkturerwartungen Dezember',2,'k','laut Dow Jones 11:05; Industrieproduktion Eurozone Oktober 11:00'],
-  ['2026-12-15T14:30','US','Erzeugerpreise November und Empire-State-Index Dezember',1,'k'],
-  ['2026-12-16T07:00','DE','Thyssenkrupp Nucera – Jahreszahlen',1,'u'],
-  ['2026-12-16T08:00','UK','Verbraucherpreise November',1,'k'],
-  ['2026-12-16T09:30','DE','Einkaufsmanagerindizes Industrie und Dienstleistungen Dezember (Flash)',3,'k'],
-  ['2026-12-16T10:00','EU','Einkaufsmanagerindizes Eurozone Dezember (Flash)',3,'k'],
-  ['2026-12-16T14:30','US','Einzelhandelsumsatz November',2,'k'],
-  ['2026-12-16T15:15','US','Industrieproduktion und Kapazitätsauslastung November',1,'k'],
-  ['2026-12-16T15:45','US','Einkaufsmanagerindizes Dezember (Flash)',1,'k'],
-  ['2026-12-17T10:00','DE','ifo-Geschäftsklima Dezember',3,'k','Metro und Zeiss-Gruppe – Jahreszahlen ebenfalls 10:00'],
-  ['2026-12-17T11:00','EU','Verbraucherpreise Eurozone November (endgültig)',1,'k'],
-  ['2026-12-17T13:00','UK','Bank of England – Zinsentscheid',2,'z'],
-  ['2026-12-17T14:15','EU','EZB-Zinsentscheid mit Stabsprojektionen',3,'z','Pressekonferenz 14:45; Markt rechnet mit weiterer Zinserhöhung'],
-  ['2026-12-17T14:30','US','Philly-Fed-Index, Baubeginne und Erstanträge Arbeitslosenhilfe',1,'k','Import- und Exportpreise November ebenfalls 14:30'],
-  ['2026-12-17T22:00','US','Micron – Zahlen 1. Quartal',1,'u','Nike 22:15'],
-  ['2026-12-18T08:00','DE','Erzeugerpreise November und NIM-Konsumklima Januar',1,'k'],
-  ['2026-12-18T10:00','DE','Bundesbank – Halbjahresprognose für Deutschland',1,'k'],
-  ['2026-12-18T16:00','US','Verbraucherstimmung Uni Michigan Dezember (2. Umfrage)',2,'k','Großer Verfallstag an der Eurex; Bank of Japan entscheidet über Zinsen (ohne Uhrzeit)'],
   ['2026-12-21T12:00','DE','Bundesbank – Monatsbericht',1,'k','DIW-Konjunkturbarometer im Tagesverlauf (ohne Uhrzeit)'],
   ['2026-12-21T16:00','EU','Verbrauchervertrauen Eurozone Dezember (vorläufig)',1,'k'],
   ['2026-12-22T07:00','DE','Hornbach – Zahlen 3. Quartal',1,'u','Baywa – Jahreszahlen 14:00'],
@@ -1335,6 +1313,13 @@ const CAL=[
   ['2026-12-23T14:30','US','BIP 3. Quartal (3. Veröffentlichung) und PCE-Preisindex November',3,'k','Persönliche Einkommen und Ausgaben sowie Auftragseingang langlebiger Güter ebenfalls 14:30'],
   ['2026-12-23T16:00','US','Verkäufe neuer Häuser November',1,'k'],
   ['2026-12-24T14:30','US','Erstanträge Arbeitslosenhilfe',1,'k','Heiligabend: Börsen Frankfurt und Wien geschlossen, New York mit verkürztem Handel; 25.12. weltweit weitgehend kein Handel'],
+  ['2026-12-28T14:30','US','Lagerbestände im Großhandel November (vorläufig)',1,'k','Dallas-Fed-Index Dezember 16:30; Börsen in London und Sydney geschlossen'],
+  ['2026-12-29T15:00','US','FHFA-Hauspreisindex Oktober',1,'k'],
+  ['2026-12-30T10:00','EU','Geldmenge M3 und Kreditvergabe November',1,'k','Spanien: Verbraucherpreise Dezember (vorläufig) 09:00'],
+  ['2026-12-30T15:45','US','Einkaufsmanagerindex Chicago Dezember',1,'k','Rohöllagerbestände EIA 16:30'],
+  ['2026-12-30T20:00','US','Fed – Protokoll der FOMC-Sitzung vom 8./9. Dezember',2,'z'],
+  ['2026-12-31T02:30','CN','Einkaufsmanagerindizes Industrie und Dienstleistungen Dezember',1,'k'],
+  ['2026-12-31T14:30','US','Erstanträge Arbeitslosenhilfe',1,'k','Silvester: Börsen Frankfurt und Wien geschlossen, Paris/Amsterdam und London verkürzt, New York geöffnet. 1. Januar (Neujahr): Börsen weltweit geschlossen; US-Zölle von 50 % auf Autos und Stahl aus Kanada treten in Kraft'],
   ['2027-01-27T20:00','US','Fed-Zinsentscheid (FOMC)',3,'z','Sitzung 26.–27. Januar, Pressekonferenz üblicherweise 20:30'],
   ['2027-02-04T14:15','EU','EZB-Zinsentscheid',3,'z','Nächste Sitzung am 4. Februar, Pressekonferenz üblicherweise 14:45']
 ];
@@ -1383,7 +1368,7 @@ $('uAdd').onclick=()=>{
   uCal.push({d:real.toISOString(),cc:$('uCc').value,e,w:+$('uW').value}); store.set('calUser',uCal);
   $('uE').value=''; m.className='msg good'; m.textContent='Termin hinzugefügt.'; renderCal();
 };
-$('calSrc').innerHTML='Termine laut <a href="https://www.onvista.de/news/2026/12-18-wochenvorschau-termine-bis-1-januar-2027-0-10-26594634" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau bis 1. Januar 2027 (onvista)</a>, <a href="https://www.finanznachrichten.de/nachrichten-2026-12/70368294-wochenvorschau-termine-bis-25-dezember-2026-016.htm" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau bis 25. Dezember (finanznachrichten.de)</a>, <a href="https://www.finanzen.net/nachricht/aktien/wochenvorschau-14-bis-20-dezember-51-kw-16113937" target="_blank" rel="noopener">Dow-Jones-Wochenvorschau KW 51</a>, <a href="https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026" target="_blank" rel="noopener">aktiencheck (EZB-Sitzung 4. Februar)</a> und <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a>, Stand 20. Dezember 2026. Termine können sich kurzfristig ändern.';
+$('calSrc').innerHTML='Termine laut <a href="https://www.finanznachrichten.de/nachrichten-2026-12/70460517-wochenvorschau-28-dezember-2026-bis-3-januar-2027-53-kw-015.htm" target="_blank" rel="noopener">Dow-Jones-Wochenvorschau KW 53 (finanznachrichten.de)</a>, <a href="https://www.finanzen.at/nachrichten/aktien/wochenvorschau-termine-bis-8-januar-2027-1036852207" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau bis 8. Januar 2027 (finanzen.at)</a>, <a href="https://www.onvista.de/news/2026/12-18-wochenvorschau-termine-bis-1-januar-2027-0-10-26594634" target="_blank" rel="noopener">dpa-AFX-Wochenvorschau bis 1. Januar 2027 (onvista)</a>, <a href="https://www.captrader.com/research/wochenrueckblick-dax-und-wall-street-dax-ueber-26-000-punkte-ki-fantasie-zurueck/" target="_blank" rel="noopener">captrader (Fed-Sitzung 27. Januar)</a>, <a href="https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026" target="_blank" rel="noopener">aktiencheck (EZB-Sitzung 4. Februar)</a> und <a href="https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm" target="_blank" rel="noopener">Federal Reserve</a>, Stand 27. Dezember 2026. Termine können sich kurzfristig ändern.';
 renderCal(); setInterval(renderCal,30000);
 
 
@@ -1920,7 +1905,7 @@ ddCalc();
 
 /* ---------- Wochenrückblick ---------- */
 // Wird jeden Sonntag automatisch aktualisiert. Format: {kw,zeitraum,schluss,veraenderung,hoch,tief,text,punkte:[...],quellen:[[Titel,URL],...]}
-const REVIEW={kw:'KW 51',zeitraum:'14.–18. Dezember 2026',schluss:25465,veraenderung:0.6,text:'Der DAX hat eine schwankungsreiche Woche mit einem kleinen Plus von rund 0,6 Prozent bei 25.465 Punkten beendet. Bis Mittwoch rutschte er nach schwachen Stimmungsdaten, steigenden Zinsen und KI-Zweifeln unter die 200-Tage-Linie und fiel auf ein Tagestief von 24.778 Punkten. Nach der erwarteten Zinserhöhung der EZB und mit Rückenwind von der Wall Street erholte sich der Index am Donnerstag und Freitag deutlich, auch der große Verfall am Freitag verlief ohne Belastung.',punkte:['Die EZB hob ihre Leitzinsen am Donnerstag wie erwartet um 0,25 Prozentpunkte an, der Einlagensatz steigt auf 2,75 Prozent; die nächste Sitzung ist am 4. Februar.','Die Einkaufsmanagerindizes für Deutschland und die Eurozone fielen im Dezember deutlich schwächer aus als erwartet, auch ZEW und ifo-Geschäftsklima enttäuschten.','Die deutschen Erzeugerpreise lagen im November 8,5 Prozent über dem Vorjahr und nähren Erwartungen weiterer Zinsschritte.','MTU verlor am Freitag fast 9 Prozent, nachdem Melrose ein vorläufiges Interesse des Triebwerksbauers bestätigt hatte; Infineon war mit über 4 Prozent größter Gewinner.','Die Bank of England ließ ihren Leitzins überraschend unverändert, Micron und Nike legten in den USA Zahlen vor.'],quellen:[['dpa-AFX: Dax knüpft an Vortagserholung an – Wochenplus (finanzen.at)','https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-dax-knuepft-an-vortagserholung-an-wochenplus-1036847899'],['aktiencheck: DAX-Analyse des Tages 16.12.2026','https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-16'],['aktiencheck: DAX-Schluss am EZB-Tag 17.12.2026','https://aktiencheck.de/artikel/dax-schluss-ezb-tag-bilanz-17-dezember-2026'],['aktiencheck: DAX-Analyse des Tages 18.12.2026','https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-18'],['dpa-AFX: Dax rutscht weiter ab (Deutsche Börse)','https://live.deutsche-boerse.com/nachrichten/ROUNDUP-Aktien-Frankfurt-Schluss-Dax-rutscht-weiter-ab-13f6e4db-8aef-4a7b-8c72-656f32df5cd7']]};
+const REVIEW={kw:'KW 52',zeitraum:'21.–23. Dezember 2026',schluss:26306,veraenderung:3.3,hoch:26420,tief:25620,text:'In der verkürzten Weihnachtswoche mit nur drei Handelstagen legte der DAX an jedem Tag zu und schloss am Mittwoch bei 26.306 Punkten, rund 3,3 Prozent über dem Stand der Vorwoche. Getragen wurde die Jahresendrally von zurückkehrender Zuversicht, Gewinnen bei Auto- und Rüstungswerten sowie fallenden Ölpreisen. Neue US-Exportbeschränkungen für Chips belasteten zwischenzeitlich Technologiewerte, und eine etwas höher als erwartete US-Inflation bremste den Aufwärtstrend nicht. Am 24. und 25. Dezember blieb die Frankfurter Börse geschlossen.',punkte:['Zum Wochenstart sprang der DAX um 1,3 Prozent an, angeführt von Salzgitter, MTU und Daimler Truck; MTU profitierte von Spekulationen um ein Interesse an Melrose.','Am Dienstag stützten europäische Autoabsatzzahlen die Hersteller, während strengere US-Exportkontrollen für Chips Infineon und SAP drückten.','Der US-Preisindex PCE stieg im November auf 3,8 Prozent und lag damit leicht über den Erwartungen; der Markt rechnet für Januar mit einer weiteren Zinserhöhung der Fed.','Nach Aussagen von Präsident Trump, derzeit keine neuen Angriffe auf den Iran zu planen, gaben die Ölpreise deutlich nach, Rheinmetall und Siemens Energy gehörten am Mittwoch zu den größten Gewinnern.','Der DAX erreichte mit fünf Gewinntagen in Folge wieder das Niveau von Mitte November, das Jahresplus liegt bei rund 7,5 Prozent.'],quellen:[['Dow Jones: Xetra-Schluss – DAX in Weihnachtsstimmung (finanznachrichten.de)','https://www.finanznachrichten.de/nachrichten-2026-12/70461146-xetra-schluss-fest-dax-in-weihnachtsstimmung-015.htm'],['Dow Jones: Xetra-Schluss – DAX setzt zur Weihnachtsrally an (finanznachrichten.de)','https://www.finanznachrichten.de/nachrichten-2026-12/70442562-xetra-schluss-dax-setzt-zur-weihnachtsrally-an-015.htm'],['finanzen.at: DAX steigt letztendlich (23.12.)','https://www.finanzen.at/nachrichten/aktien/xetra-handel-dax-steigt-letztendlich-1036852065'],['finanzen.at: DAX verbucht Gewinne (21.12.)','https://www.finanzen.at/nachrichten/aktien/pluszeichen-in-frankfurt-dax-verbucht-gewinne-1036849256'],['Börsen-Zeitung: Dax geht mit Gewinnen in die Weihnachtspause','https://www.boersen-zeitung.de/kapitalmaerkte/dax-geht-mit-gewinnen-in-die-weihnachtspause'],['boerse-express: Autowerte tragen, Chipwerte bremsen','https://www.boerse-express.com/news/articles/dax-autowerte-tragen-chipwerte-bremsen-973904'],['aktiencheck: DAX-Analyse des Tages 23.12.2026','https://aktiencheck.de/artikel/dax-analyse-des-tages-2026-12-23']]};
 function renderReview(){
   const r=REVIEW, el=$('review');
   if(!r){el.innerHTML='<div class="msg">Der erste Rückblick erscheint am Sonntag, 25. Oktober, nach Handelsschluss der Woche. Ab dann steht hier jede Woche, wie sich der DAX bewegt hat und welche Ereignisse ihn bewegt haben.</div>';return;}
